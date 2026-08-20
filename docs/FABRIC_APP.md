@@ -1,6 +1,6 @@
 # Fabric app (internal estimator)
 
-The public calculator at [bichart.ai/cost-calculator](https://bichart.ai/cost-calculator?utm_source=github) is this repo: a three-step estimate anyone can run in a browser.
+The **Simple Migration Calculator App** at [bichart.ai/cost-calculator](https://bichart.ai/cost-calculator?utm_source=github) is this repo: a three-step estimate anyone can run in a browser. Scenario saving is disabled here.
 
 The **Fabric app** is the same pricing engine hosted as a Microsoft Fabric App. Use it when you need the estimator inside a customer workspace, with sign-in and saved scenarios.
 
@@ -8,12 +8,12 @@ Reference implementation: `C:\code\bichart\rayfin\myfirstapp` (Rayfin item name:
 
 ## What you get vs this repo
 
-| | Public calculator (this repo) | Fabric app |
+| | Simple Migration Calculator App (this repo) | Fabric app |
 |---|---|---|
 | Audience | Prospects, GitHub, marketing site | Internal / customer Fabric workspace |
 | Flow | Inventory → Team → Results | Inventory → Assumptions → Calculator |
 | Auth | None | Fabric SSO via Rayfin |
-| Persistence | Browser localStorage | Saved scenarios (`CalculatorScenario` + `MigrationClient`) |
+| Scenarios | Disabled — no save/load | Saved scenarios (`CalculatorScenario` + `MigrationClient`) |
 | Extra knobs | Hidden (defaults applied) | Rates, phase split, technology cost, load/save |
 
 Both use `src/lib/pricing` (model v1). Change hours, rates, or BIChart savings there.
@@ -48,5 +48,5 @@ Do not edit the Fabric SQL database in the portal. Schema changes go in `rayfin/
 
 ## When to use which
 
-- **Share a link / GitHub / website** → public calculator
+- **Share a link / GitHub / website** → Simple Migration Calculator App
 - **Run the estimate with a customer in Fabric, save named scenarios** → Fabric app

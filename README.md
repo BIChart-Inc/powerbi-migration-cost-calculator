@@ -1,6 +1,6 @@
-# Power BI migration cost calculator
+# Simple Migration Calculator App
 
-Estimate Tableau-to-Power BI migration effort, duration, and cost.
+Estimate Tableau-to-Power BI migration effort, duration, and cost. This app does not save scenarios.
 
 **Try it:** [bichart.ai/cost-calculator](https://bichart.ai/cost-calculator?utm_source=github)
 
@@ -36,7 +36,9 @@ npm run typecheck
 
 ## Related
 
-The public calculator is the lightweight version. The Fabric-hosted app is the internal estimator with saved scenarios and the same pricing engine — see [docs/FABRIC_APP.md](docs/FABRIC_APP.md).
+This is the lightweight public app. **Scenario saving is disabled** — there is no save/load, no accounts, and no named estimates. Draft inputs stay in the browser only.
+
+The Fabric-hosted app is the internal estimator with saved scenarios and the same pricing engine — see [docs/FABRIC_APP.md](docs/FABRIC_APP.md).
 
 ## License
 

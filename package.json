@@ -1,6 +1,6 @@
 {
-  "name": "powerbi-migration-cost-calculator",
-  "description": "BIChart Tableau-to-Power BI migration cost estimator.",
+  "name": "simple-migration-calculator-app",
+  "description": "Simple Migration Calculator App — Tableau to Power BI effort, duration, and cost.",
   "private": true,
   "license": "AGPL-3.0",
   "version": "0.1.0",

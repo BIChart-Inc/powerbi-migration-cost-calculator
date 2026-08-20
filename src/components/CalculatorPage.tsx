@@ -6,6 +6,7 @@ import { StepNav, type WizardStep } from "@/components/StepNav";
 import { TeamStep } from "@/components/TeamStep";
 import { useCalculator } from "@/hooks/useCalculator";
 import { useLocalStorage } from "@/hooks/useLocalStorage";
+import { APP_NAME } from "@/lib/app-name";
 import { DEFAULT_WIZARD_INVENTORY, DEFAULT_WIZARD_TEAM } from "@/lib/defaults";
 import { suggestDefaultSplit, workbooksInScope } from "@/lib/scope";
 
@@ -34,7 +35,10 @@ export function CalculatorPage() {
   return (
     <div className="min-h-screen bg-background">
       <div className="mx-auto max-w-5xl px-4 py-8 md:px-8 md:py-10">
-        <StepNav activeStep={step} onStepChange={setStep} />
+        <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-lg font-semibold tracking-tight text-foreground">{APP_NAME}</p>
+          <StepNav activeStep={step} onStepChange={setStep} />
+        </div>
 
         <div className="mt-6 rounded-3xl bg-card p-6 shadow-card md:p-10">
           {step === "inventory" && (

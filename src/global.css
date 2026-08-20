@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f4f3f0;
+  --color-foreground: #1b2d4f;
+
+  --color-card: #ffffff;
+  --color-card-foreground: #1b2d4f;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1b2d4f;
+
+  --color-primary: #d4af37;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #f7f4ea;
+  --color-secondary-foreground: #1b2d4f;
+
+  --color-muted: #f0efec;
+  --color-muted-foreground: #7a8190;
+
+  --color-accent: #c9a227;
+  --color-accent-foreground: #1b2d4f;
+
+  --color-destructive: #c50f1f;
+  --color-destructive-foreground: #ffffff;
+
+  --color-border: #e4e2dc;
+  --color-input: #d9d6cf;
+  --color-ring: #d4af37;
+
+  --color-navy: #1b2d4f;
+  --color-cream: #f7f4ea;
+
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+  --radius: 10px;
+
+  --font-heading: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+  --font-base: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-base);
+  }
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+@utility shadow-card {
+  box-shadow: 0 18px 40px -24px rgb(27 45 79 / 18%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@utility animate-fade-in {
+  animation: fade-in 0.35s ease-out;
+}
